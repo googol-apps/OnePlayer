@@ -90,6 +90,8 @@ import com.zs.compose.foundation.background
 import com.zs.compose.foundation.fullLineSpan
 import androidx.compose.foundation.layout.plus
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.ui.draw.paint
+import com.zs.audiofy.common.compose.ambientBackgroundEffect
 import com.zs.audiofy.common.gap_small
 import com.zs.audiofy.common.gap_medium
 import com.zs.compose.foundation.stickyHeader
@@ -437,6 +439,9 @@ fun <T> Files(
     //
     Scaffold(
         fabPosition = FabPosition.End,
+        containerColor = Color.Transparent,
+        contentColor = AppTheme.colors.onBackground,
+        modifier = Modifier.paint(remember(colors) { colors.ambientBackgroundEffect }),
         // Collapsable TopAppBar
         topBar = {
             FilesTopAppBar(

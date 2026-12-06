@@ -40,6 +40,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.paint
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
@@ -212,10 +213,14 @@ inline fun RowScope.OverflowMenu(
         }
 
         // DropdownMenu: shows remaining items beyond the collapsed count
+        val colors = AppTheme.colors
         DropDownMenu(
             expanded = show,
             onDismissRequest = { onDismissRequest(false) },
-            modifier = Modifier.widthIn(min = 180.dp)
+            modifier = Modifier.widthIn(min = 180.dp),
+            background = Background(Modifier.background(remember(colors) { colors.ambientBackgroundEffect })),
+            contentColor = colors.onBackground,
+            border = colors.shine
         ) {
             val remaining = size - collapsed
 

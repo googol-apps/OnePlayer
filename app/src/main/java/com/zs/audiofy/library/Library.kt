@@ -76,6 +76,8 @@ import com.zs.compose.foundation.ImageBrush
 import com.zs.compose.foundation.background
 import com.zs.compose.foundation.lerp
 import androidx.compose.foundation.layout.plus
+import androidx.compose.ui.draw.paint
+import com.zs.audiofy.common.compose.ambientBackgroundEffect
 import com.zs.compose.foundation.textResource
 import com.zs.compose.foundation.thenIf
 import com.zs.compose.foundation.visualEffect
@@ -276,6 +278,9 @@ fun Library(viewState: LibraryViewState) {
     TwoPane(
         spacing = Res.space.normal,
         strategy = strategy,
+        containerColor = Color.Transparent,
+        contentColor = colors.onBackground,
+        modifier = Modifier.paint(remember(colors) { colors.ambientBackgroundEffect }),
         // TODO - Observe if AppNavBar is Positioned in Side or Bottom.
         topBar = {
             LibraryTopAppBar(

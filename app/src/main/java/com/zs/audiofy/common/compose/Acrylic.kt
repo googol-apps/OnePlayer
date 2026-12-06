@@ -28,6 +28,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.NonRestartableComposable
+import androidx.compose.runtime.annotation.RememberInComposition
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithCache
@@ -177,8 +178,8 @@ val Colors.shine
         0.5.dp,
         verticalGradient(
             listOf(
-                if (isLight) background else Color.Gray.copy(0.24f),
-                if (isLight) background.copy(0.3f) else Color.Gray.copy(0.075f),
+                if (isLight) Color.White else Color.Gray.copy(0.24f),
+                if (isLight) Color.White.copy(0.3f) else Color.Gray.copy(0.075f),
             )
         )
     )
@@ -368,3 +369,28 @@ private fun Modifier.acrylic(containerColor: Color, accent: Color) =
             }
         }
         .visualEffect(ImageBrush.NoiseBrush, if (containerColor.luminance() > 0.5f) 0.1f else 0.05f)
+
+val Colors.ambientBackgroundEffect
+    @RememberInComposition
+    get() = AmbientAccentPainter(background, accent =accent.copy(if (isLight) 0.1f else 0.03f))
+
+/**
+ * A translucent white fill that mimics a thin glossy layer of glass over the
+ * background, meant to sit behind [shine].
+ *
+ * - In a light theme, it is a fairly visible white veil (40% opacity) so the
+ *   surface stays distinct from a light background.
+ * - In a dark theme, it is almost transparent (3% opacity), just enough to lift
+ *   the surface slightly without washing out the dark background.
+ *
+ * Pair it with [shine] for the full glass look:
+ * ```
+ * Surface(
+ *     shape = Folder,
+ *     color = AppTheme.colors.glaze,
+ *     border = AppTheme.colors.shine,
+ * )
+ * ```
+ */
+val Colors.glaze: Color
+    get() = Color.White.copy(if (isLight) 0.4f else 0.03f)

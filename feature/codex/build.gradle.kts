@@ -65,6 +65,6 @@ android {
 // -----------------------------
 dependencies {
     implementation(project(":app"))
-    implementation(libs.media3.exoplayer) // fixes "Cannot access 'androidx.media3.exoplayer.DefaultRenderersFactory' which is a supertype of 'io.github.anilbeesetti.nextlib.media3ext.ffdecoder.NextRenderersFactory'. Check your module classpath for missing or conflicting dependencies."
+    implementation(libs.media3.exoplayer)
     implementation(libs.nextlib)  // Media3 decoders + extensions
 }
