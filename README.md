@@ -27,18 +27,53 @@ height="80" />](https://github.com/iZakirSheikh/OnePlayer/releases/latest)
 [<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" height="80">](https://apt.izzysoft.de/fdroid/index/apk/com.googol.android.apps.oneplayer)
 
 👉We’re still in active development and your feedback matters!
+
 1. Email: helpline.prime.zs@gmail.com
 2. Telegram: https://t.me/audiofy_support
 
 <!--Description-->
 
-One (Media) Player is an offline‑first, all‑in‑one, all‑format native Android player designed to be your universal hub for music and video. Built for Android devices, it delivers effortless playback across every format — MP4, MKV, AVI, MOV, FLV, WMV, WEBM, FLAC, MP3, AAC, OGG, WAV, AVC, HEVC (H.265), HD, SD, 4K, 8K, and more — ensuring high‑resolution audio and video run flawlessly.
+One (Media) Player is an offline‑first, all‑in‑one, all‑format native Android player designed to be
+your universal hub for music and video. Built for Android devices, it delivers effortless playback
+across every format — MP4, MKV, AVI, MOV, FLV, WMV, WEBM, FLAC, MP3, AAC, OGG, WAV, AVC, HEVC
+(H.265), HD, SD, 4K, 8K, and more — ensuring high‑resolution audio and video run flawlessly.
 
-<i>Originally evolving from [Audiofy (audio‑only)](https://github.com/iZakirSheikh/Audiofy), this upgraded release transforms the experience into a complete universal media player — combining simplicity, power, and versatility in one native app.
+<i>Originally evolving from [Audiofy (audio‑only)](https://github.com/iZakirSheikh/Audiofy), this
+upgraded release transforms the experience into a complete universal media player — combining
+simplicity, power, and versatility in one native app.
 </i>
 
+## 📦 Editions
+
+One Player comes in four editions, so you can pick the one that fits how you want to use it.
+
+| Edition              | Version name | Ads | Telemetry | In-app purchases | Where to get it     |
+|----------------------|--------------|:---:|:---------:|:----------------:|---------------------|
+| **Standard**         | `x.y.z`      | ✅  |    ✅     |        ✅        | Google Play         |
+| **Community** (FOSS) | `x.y.z-foss` | ❌  |    ❌     |        ❌        | GitHub, IzzyOnDroid |
+| **Plus**             | `x.y.z-plus` | ✅  |    ❌     |        ✅        | Google Play         |
+| **Gold**             | `x.y.z-gold` | ❌  |    ❌     |        ❌        | Google Play         |
+
+- **Standard** is the default edition. It's supported by ads and includes in-app purchases.
+- **Community** is the open-source build: minimal, free, with no ads, no tracking and no purchases.
+- **Plus** is the privacy-friendly edition: same as Standard, but with telemetry disabled.
+- **Gold** is the full-unlock edition: every feature enabled, with no ads, no telemetry and nothing
+  to buy.
+
+### 💛 Support the project
+
+One Player is built and maintained independently. If you enjoy it, please consider getting the
+**Gold edition on Google Play**. It unlocks everything, and your purchase directly helps fund
+development, bug fixes and new features. Thank you! 🙏
+
+[<img alt='Get Gold on Google Play'
+src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png'
+height="80" />](https://play.google.com/store/apps/details?id=com.googol.android.apps.oneplayer.full)
+
 ## Preview
+
 ### Tablets/ Horizontal
+
 <!-- SHOT -1-->
 <div style="width:100%; display:flex; justify-content:space-between;">
       <a href="https://play-lh.googleusercontent.com/r9lXltFxt1UoTNKGh7eJk4sdm7-HaVjBbPAB9oznfnbb5OBFY0soHztQepoDjvEVEaixYXBR49k5_sHj783lLw=w526-h296-rw">
@@ -51,6 +86,7 @@ One (Media) Player is an offline‑first, all‑in‑one, all‑format native An
 </div>
 
 ### Mobile Phones
+
 <div style="width:100%; display:flex; justify-content:space-between;">
       <!-- Shot1 -->
       <a href="https://play-lh.googleusercontent.com/nxfEFB66rXPDiH-CyqTnP0ce-ulqdiidK1KUUzLwygtwZC7uurfPtvOKSCPM_Y7yWYNFJO2j5JiPnCBy3fjM=w2560-h1440-rw">
@@ -83,8 +119,8 @@ One (Media) Player is an offline‑first, all‑in‑one, all‑format native An
 - **Video**: H.263, H.264 AVC (Baseline Profile; Main Profile on Android 6+), H.265 HEVC, MPEG-4 SP,
   VP8, VP9, AV1
     - Support depends on Android device
-- **Audio**: Vorbis, Opus, FLAC, ALAC, PCM/WAVE (μ-law, A-law), MP1, MP2, MP3, AMR (NB, WB), AAC (
-  LC, ELD, HE; xHE on Android 9+), AC-3, E-AC-3, DTS,
+- **Audio**: Vorbis, Opus, FLAC, ALAC, PCM/WAVE (μ-law, A-law), MP1, MP2, MP3, AMR (NB, WB), AAC
+  (LC, ELD, HE; xHE on Android 9+), AC-3, E-AC-3, DTS,
   DTS-HD, TrueHD
     - Support provided by ExoPlayer FFmpeg extension
 - **Subtitles**: SRT, SSA, ASS, TTML, VTT, DVB
@@ -115,7 +151,6 @@ Comming soon...
 
 ![Translation Status](https://badges.awesome-crowdin.com/translation-16583273-741779.png)-->
 
-
 ### Open Source Projects
 
 - [Audiofy](https://github.com/iZakirSheikh/Audiofy)
@@ -125,6 +160,11 @@ Comming soon...
 - [ReadYou](https://github.com/Ashinch/ReadYou)
 - [Seal](https://github.com/JunkFood02/Seal)
 - [Next Player](https://github.com/anilbeesetti/nextplayer)
+
+## 🧩 More Projects
+
+Like One Player? Check out my other apps and projects at [**googol-apps (Googol
+Apps)**](https://github.com/googol-apps) on GitHub.
 
 ## 🔖 License
 
