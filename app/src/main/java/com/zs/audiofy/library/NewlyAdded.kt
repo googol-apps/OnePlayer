@@ -44,6 +44,7 @@ import com.zs.audiofy.audios.RouteAudios
 import com.zs.audiofy.common.Res
 import com.zs.audiofy.common.compose.LocalNavController
 import com.zs.audiofy.common.compose.emit
+import com.zs.audiofy.common.compose.glaze
 import com.zs.compose.foundation.decorator.decorator
 import com.zs.compose.theme.AppTheme
 import com.zs.compose.theme.Surface
@@ -79,7 +80,8 @@ private fun NewlyAddedItem(
 ) {
     val colors = AppTheme.colors
     Surface(
-        color = colors.background(2.dp),
+        color = colors.glaze,
+        contentColor = colors.onBackground,
         shape = AppTheme.shapes.large,
         onClick = onClick,
         modifier = modifier

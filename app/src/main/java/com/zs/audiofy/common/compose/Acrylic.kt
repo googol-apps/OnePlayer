@@ -393,4 +393,4 @@ val Colors.ambientBackgroundEffect
  * ```
  */
 val Colors.glaze: Color
-    get() = Color.White.copy(if (isLight) 0.4f else 0.03f)
+    get() = Color.White.copy(if (isLight) 0.3f else 0.02f)
