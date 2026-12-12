@@ -372,7 +372,7 @@ private fun Modifier.acrylic(containerColor: Color, accent: Color) =
 
 val Colors.ambientBackgroundEffect
     @RememberInComposition
-    get() = AmbientAccentPainter(background, accent =accent.copy(if (isLight) 0.1f else 0.03f))
+    get() = AmbientAccentPainter(if (isLight) Color.White else background, accent =accent.copy(if (isLight) 0.1f else 0.03f))
 
 /**
  * A translucent white fill that mimics a thin glossy layer of glass over the
