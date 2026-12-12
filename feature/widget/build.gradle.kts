@@ -26,7 +26,7 @@ kotlin {
 android {
     // Unique namespace for generated R class and manifest
     namespace = "com.zs.feature.widget"
-    compileSdk = 37 // Compile against the latest Android SDK version
+    compileSdk { version = release(37) { minorApiLevel = 2 } } // Compile against Android SDK level 36 → latest APIs available
     buildFeatures { compose = true } // Enable Jetpack Compose support
 
     // Java compatibility settings (ensures consistent bytecode level)

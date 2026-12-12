@@ -50,7 +50,7 @@ android {
     // Unique namespace for this core library module
     namespace = "com.zs.core"
     // Compile against Android SDK level 36 → latest APIs available
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } } // Compile against Android SDK level 36 → latest APIs available
     buildFeatures { buildConfig = true; resValues = true }
 
     // -----------------------------
