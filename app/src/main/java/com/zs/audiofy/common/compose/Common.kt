@@ -46,6 +46,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.drawscope.ContentDrawScope
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.zs.compose.theme.AppTheme
@@ -367,3 +368,6 @@ inline fun timer(mills: Long): LongState {
     }
     return state // Return the state object that holds the current time.
 }
+
+fun Color.toCssHex(): String =
+    String.format("#%06X", 0xFFFFFF and toArgb())
